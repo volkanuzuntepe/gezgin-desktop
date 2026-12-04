@@ -1,0 +1,80 @@
+{
+  "version": "2026.11.29",
+  "build": 325,
+  "build_timestamp": "2026-12-04 15:29:16 +0300",
+  "url": "https://github.com/volkanuzuntepe/gezgin-desktop/releases/download/v2026.11.29.325/GezginDesktop-2026.11.29.325-Setup.exe",
+  "sha256": "c5d3a8ec8f56cb11f2c5e69cccf32f25b63d58d66ca18d76b52b160e9c85a225",
+  "signature": "81e504df7294af94d7d2b7bcd7524c4cf0ccc494f2d95032e183d9dcb688928e513021bf54e9e29a7d6271a6373382eb86f6f8b2d06f257dc0c3eba66902f106",
+  "notes": "",
+  "mandatory": false,
+  "display_version": "2026.11.29.325",
+  "files": [
+    {
+      "path": "gezgin-desktop.exe",
+      "size": 19802112,
+      "sha256": "0196a080b2f4be3b4c36a28313a27cb7314f9aac8357242d923542710d39c325",
+      "encoding": "7z",
+      "urls": [
+        "https://raw.githubusercontent.com/volkanuzuntepe/gezgin-desktop/guncelleme/files/1e6c7f2205ab547a85cd0c3087ed3899ce8ffe60059f74bba8514c6ee27f71b7.7z"
+      ],
+      "packed_size": 5209142,
+      "packed_sha256": "1e6c7f2205ab547a85cd0c3087ed3899ce8ffe60059f74bba8514c6ee27f71b7"
+    },
+    {
+      "path": "gezgin-explorer.exe",
+      "size": 24588288,
+      "sha256": "92980239f7a11b5e4bd8018576f846004e7d389f064184554ec45aa7d98190bb",
+      "encoding": "7z",
+      "urls": [
+        "https://raw.githubusercontent.com/volkanuzuntepe/gezgin-desktop/guncelleme/files/049697e2409d31e979ec2f0773e4893a880986a9c99cc73a817f9b17406d47af.7z"
+      ],
+      "packed_size": 6013980,
+      "packed_sha256": "049697e2409d31e979ec2f0773e4893a880986a9c99cc73a817f9b17406d47af"
+    },
+    {
+      "path": "gezgin-explorer-host.exe",
+      "size": 648192,
+      "sha256": "456f4d30cc64e5889501fecd5aa2b08146c1961db7071635b35cc22c95a10f31",
+      "encoding": "7z",
+      "urls": [
+        "https://raw.githubusercontent.com/volkanuzuntepe/gezgin-desktop/guncelleme/files/06917eaf66225ab300959bf754c3cd7f1cb8073bfa6108a18a42d30032d48fe1.7z"
+      ],
+      "packed_size": 244547,
+      "packed_sha256": "06917eaf66225ab300959bf754c3cd7f1cb8073bfa6108a18a42d30032d48fe1"
+    },
+    {
+      "path": "gezgin_dosyasec.dll",
+      "size": 421376,
+      "sha256": "5b4eeb56a51dcd1500db39c9f9f1f3636f0d47837d351fde846da150d5634ec2",
+      "encoding": "7z",
+      "urls": [
+        "https://raw.githubusercontent.com/volkanuzuntepe/gezgin-desktop/guncelleme/files/97579c8aa548d6cdd930fbabe5d9438e06c945255e306c3cf4f4c16d4fb95828.7z"
+      ],
+      "packed_size": 123889,
+      "packed_sha256": "97579c8aa548d6cdd930fbabe5d9438e06c945255e306c3cf4f4c16d4fb95828"
+    },
+    {
+      "path": "EULA.txt",
+      "size": 4737,
+      "sha256": "aa16fae0518a9446f8d08541fee1e94e42ff4da8d7ed30265285a9baef867b17",
+      "encoding": "7z",
+      "urls": [
+        "https://raw.githubusercontent.com/volkanuzuntepe/gezgin-desktop/guncelleme/files/8278eea098c72690c452f9b646dc2d7bb8090b2086068a75beb682a002627445.7z"
+      ],
+      "packed_size": 2418,
+      "packed_sha256": "8278eea098c72690c452f9b646dc2d7bb8090b2086068a75beb682a002627445"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 38936,
+      "sha256": "0662f2b23e4c181e82f4e4c35ccaadc915628ff5403b1c2b7b35768a063eb718",
+      "encoding": "7z",
+      "urls": [
+        "https://raw.githubusercontent.com/volkanuzuntepe/gezgin-desktop/guncelleme/files/6b646943b795a4f8db577d3ecc9c5d4ad7024b56fa35f99adda5128c7be3da7a.7z"
+      ],
+      "packed_size": 10287,
+      "packed_sha256": "6b646943b795a4f8db577d3ecc9c5d4ad7024b56fa35f99adda5128c7be3da7a"
+    }
+  ],
+  "files_signature": "bf6a7fb7db157e823d5044e426b5d867f8917dcd7ef1610320cf90f8f6772f704e12b12da989198922d2f48e49d95051cc1821835a478760035b1840ca20ac05"
+}
